@@ -43,7 +43,7 @@ def get_client():
 
 @st.cache_data(ttl=1800, show_spinner=False)
 def fetch_live_news(feed_url: str) -> list[dict]:
-    feed = feedparser.parse(feed_url)
+    feed = feedparser.parse(feed_url, agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64)")
     items = []
     for entry in feed.entries[:12]:
         items.append(
