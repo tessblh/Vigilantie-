@@ -8,10 +8,11 @@ import streamlit as st
 MODEL = "claude-haiku-4-5-20251001"
 
 RSS_FEEDS = {
-    "CNBC World News": "https://cnbc.com",
-    "CNBC Economy": "https://cnbc.com",
-    "BBC Business": "https://bbci.co.uk",
+    "CNBC World News": "https://www." + "https://cnbc.com",
+    "CNBC Economy": "https://www." + "https://cnbc.com",
+    "BBC Business": "https://feeds." + "bbci.co.uk/news/business/rss.xml",
 }
+
 
 SYSTEM_PROMPT = """You are a senior geopolitical and corporate financial risk analyst for Vigilantie.
 You receive a company profile and a news item inside <news> tags.
