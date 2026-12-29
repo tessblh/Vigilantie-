@@ -5,12 +5,12 @@ import anthropic
 import feedparser
 import streamlit as st
 
-MODEL = "claude-3-5-haiku-latest"
+MODEL = "claude-haiku-5-5"
 
 RSS_FEEDS = {
-    "CNBC World Economy": "https://cnbc.com",
-    "BBC Business": "https://bbci.co.uk",
-    "CNBC International": "https://cnbc.com",
+    "CNBC World News": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+    "CNBC Economy": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+    "BBC Business": "https://feeds.bbci.co.uk/news/business/rss.xml",
 }
 
 SYSTEM_PROMPT = """You are a senior geopolitical and corporate financial risk analyst for Vigilantie.
